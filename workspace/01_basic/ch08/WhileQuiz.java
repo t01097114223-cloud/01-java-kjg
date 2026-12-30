@@ -13,4 +13,3 @@ public class WhileQuiz {
         System.out.println("1부터 10까지의 합: " + sum); // 55
     }
 }
-

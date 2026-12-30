@@ -9,17 +9,16 @@ public class ForSumTest {
         int sum = 0;
 
         while(i <= 10){
-            sum = sum + i;
+            sum += i;
             i++;
         }
-         */
+        */
 
         int sum = 0;
         for(int i = 1; i <= 10; i++){
-            sum += 1;
+            sum += i;
         }
 
         System.out.println("1부터 10까지의 합: " + sum); // 55
-
     }
 }

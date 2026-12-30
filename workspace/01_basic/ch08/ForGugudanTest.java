@@ -1,6 +1,6 @@
 package ch08;
 
-// 입력받은 숫자로 구구단을 출력하자
+// 입력받은 숫자로 구구단을 출력
 public class ForGugudanTest {
     public static void main(String[] args){
         // 명령행 매개변수 추출

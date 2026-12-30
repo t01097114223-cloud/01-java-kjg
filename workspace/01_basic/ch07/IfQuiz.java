@@ -12,6 +12,7 @@ public class IfQuiz {
     public static void main(String[] args) {
         int score = 89;
 
+
         // 이곳에 코드를 작성하세요.
 
     }

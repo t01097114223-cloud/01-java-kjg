@@ -8,27 +8,84 @@ package ch07;
 // - 60점 이상 ~ 69점 이하: D
 // - 0점 이상 ~ 59점 이하: F
 // - 그 외의 점수 (음수이거나 100점을 초과하는 경우): "올바르지 않은 점수입니다." 출력
-
 public class IfSolve {
     public static void main(String[] args) {
         int score = 89;
 
-        if (100 >= score && score >= 90) {
-            System.out.println("A");
-        }else if (89 >= score && score >= 80){
-            System.out.println("B");
-        }else if (79 >= score && score >= 70){
-            System.out.println("C");
-        }else if (69 >= score && score >= 60){
-            System.out.println("D");
-        }else if (59 >= score && score >= 0){
-            System.out.println("F");
-        }else{
-            System.out.println("올바르지 않은 점수입니다.");
-        }
 
         // 이곳에 코드를 작성하세요.
+        if(score > 100 || score < 0) System.out.println("올바르지 않은 점수입니다.");
+        else if(score >= 90) System.out.println("A");
+        else if(score >= 80) System.out.println("B");
+        else if(score >= 70) System.out.println("C");
+        else if(score >= 60) System.out.println("D");
+        else if(score >= 0) System.out.println("F");
 
+
+        // 서동현
+        if(score>=0 && score<101){
+            if (score>= 90){
+                System.out.println("A등급입니다.");
+            } else if (score>=80) {
+                System.out.println("B등급입니다.");
+            } else if (score>=70) {
+                System.out.println("C등급입니다.");
+            } else if (score>=60) {
+                System.out.println("D등급입니다.");
+            }else {
+                System.out.println("F입니다.");
+            }
+        }
+        else{
+            System.out.println("잘못된 입력값입니다.");
+        }
+
+        // 황정희
+        if(score > 100 || score < 0) {
+            System.out.println("올바르지 않은 점수입니다.");
+        }else if(score >= 90) {
+            System.out.println("A");
+        } else if(score >= 80) {
+            System.out.println("B");
+        } else if(score >= 70) {
+            System.out.println("C");
+        } else if(score >= 60) {
+            System.out.println("D");
+        } else if (score >= 0) {
+            System.out.println("F");
+        }
+
+        // 정아람
+        if (score < 0 || score > 100) {
+            System.out.println("올바르지 않은 점수입니다.");
+        } else if (score >= 90) {
+            System.out.println("A");
+        } else if (score >= 80) {
+            System.out.println("B");
+        } else if (score >= 70) {
+            System.out.println("C");
+        } else if (score >= 60) {
+            System.out.println("D");
+        } else {
+            System.out.println("F");
+        }
+
+        // 김민찬
+        if (score <= 100 && score >= 0) {
+            if (score >= 90) {
+                System.out.println("A");
+            } else if (score >= 80) {
+                System.out.println("B");
+            } else if (score >= 70) {
+                System.out.println("C");
+            } else if (score >= 60) {
+                System.out.println("D");
+            } else {
+                System.out.println("F");
+            }
+        } else {
+            System.out.println("올바르지 않은 점수입니다.");
+        }
     }
 }
 

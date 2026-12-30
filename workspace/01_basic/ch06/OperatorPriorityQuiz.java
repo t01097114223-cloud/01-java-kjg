@@ -22,4 +22,3 @@ public class OperatorPriorityQuiz {
         System.out.println("입장 가능 여부: " + canEnter); // true
     }
 }
-

@@ -1,4 +1,5 @@
 package ch05;
+
 import java.util.Scanner;
 
 public class ScannerTest {
@@ -14,6 +15,7 @@ public class ScannerTest {
         System.out.print("키 입력: ");
         double height = scanner.nextDouble();
 
-        System.out.printf("입력 결과 - 이름: %s , 나이: %d , 키: %.1f", name, age, height);
+        System.out.printf("입력 결과 - 이름: %s, 나이: %d, 키: %.1f", name, age, height);
+
     }
 }

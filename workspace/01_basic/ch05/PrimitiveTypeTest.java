@@ -2,12 +2,12 @@ package ch05;
 
 public class PrimitiveTypeTest {
     public static void main(String[] args){ // main 메서드: 자바 프로그램의 시작
-        //주석
+        // 주석
         int age; // 1. 변수 선언
         age = 25; // 2. 변수에 값 할당
         System.out.println(age); // 콘솔에 지정한 값을 출력하고 줄바꿈
         age = 30; // 변수에 값을 재할당
-        System.out.println(age);
+        System.out.println(age); // 콘솔에 지정한 값을 출력하고 줄바꿈
 
         int score = 100; // 3. 변수 선언과 동시에 값 할당
         System.out.println(score);
@@ -21,7 +21,7 @@ public class PrimitiveTypeTest {
         int num = 100000000;
         System.out.println(num);
 
-        long bigNum = 100000000000L;
+        long bigNum = 10000000000L;
         System.out.println(bigNum);
 
         double pi = 3.1415926535;
@@ -29,9 +29,10 @@ public class PrimitiveTypeTest {
         // 반지름이 5인 원의 넓이를 계산해서 출력
         System.out.println(pi * 5 * 5);
         // 반지름이 4인 원의 넓이를 계산해서 출력
+        pi = 3.14;
         System.out.println(pi * 4 * 4);
 
-        float shortPi = 3.14f;
+        float shortPi = 3.14F;
         System.out.println(shortPi);
 
         boolean isGood = true;
@@ -51,13 +52,12 @@ public class PrimitiveTypeTest {
         System.out.println(lastName);
         System.out.println(firstName + " " + lastName); // +: 결합 연산자
 
-        // final:; 상수 선언
+        // final: 상수 선언
         final double PI = 3.1415926535;
         // 반지름이 5인 원의 넓이를 계산해서 출력
         System.out.println(PI * 5 * 5);
         // 반지름이 4인 원의 넓이를 계산해서 출력
-        // PI = 3.14 선언 불가
+//        PI = 3.14; // 상수는 재할당을 할 수 없음
         System.out.println(PI * 4 * 4);
-
     }
 }

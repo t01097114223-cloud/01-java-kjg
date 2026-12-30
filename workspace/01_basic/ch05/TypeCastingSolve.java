@@ -22,4 +22,3 @@ public class TypeCastingSolve {
         System.out.println("'A'의 코드값: " + code); // 65
     }
 }
-

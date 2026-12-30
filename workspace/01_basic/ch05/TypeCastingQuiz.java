@@ -22,4 +22,3 @@ public class TypeCastingQuiz {
         System.out.println("'A'의 코드값: " + code); // 65
     }
 }
-

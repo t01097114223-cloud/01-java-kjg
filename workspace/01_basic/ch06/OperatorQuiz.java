@@ -38,4 +38,3 @@ public class OperatorQuiz {
         System.out.println(year + "년은 윤년인가요? " + isLeapYear); // 2028년은 윤년인가요? true
     }
 }
-

@@ -8,17 +8,17 @@ public class SwitchQuiz {
         String role = "ADMIN"; // "ADMIN" 또는 "USER"
 
         // SUN, SAT 경우 "주말" 출력
-        // MON, TUE, WED, THU, FRI "경영"출력
-        // 그 박의 경우 "알 수 없음" 출력
+        // MON, TUE, WED, THU, FRI "평일" 출력
+        // 그 밖의 경우 "알 수 없음" 출력
         String day = "SUN"; // SUN, MON, TUE, WED, THU, FRI, SAT
 
         // 1이면 "하나"
         // 2이면 "둘"
-        // 나머지는 "기타"
-
+        // 나머지는 "기타" 출력
         int number = 2; // 1 또는 2
         String result = "";
 
         System.out.println(result);
     }
+
 }

@@ -7,5 +7,7 @@ public class ForQuiz {
         // 1~100 홀수 합계
 
         // 1~100 짝수 합계
+
+
     }
 }

@@ -11,7 +11,7 @@ public class OperatorPrioritySolve {
         System.out.println("\n=== [문제 2] 중첩 삼항 연산자 ===");
         int score = 82;
         // [문제 2] 90점 이상 "A", 80점 이상 "B", 그 외 "C"가 되도록 삼항 연산자를 작성하세요.
-        String grade = (score >= 90) ? "A" : (score >= 80) ? "B" : "c" ; // 이 부분을 수정하세요.
+        String grade = score >= 90 ? "A" : (score >= 80 ? "B" : "C"); // 이 부분을 수정하세요.
         System.out.println("학점: " + grade); // B
 
         System.out.println("\n=== [문제 3] 비교 연산자와 논리 연산자 결합 ===");
@@ -22,4 +22,3 @@ public class OperatorPrioritySolve {
         System.out.println("입장 가능 여부: " + canEnter); // true
     }
 }
-

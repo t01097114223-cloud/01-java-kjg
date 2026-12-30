@@ -9,14 +9,15 @@ public class OperatorTest {
 
         num3 = num2 * num1; // 28 * 5 = 140
         num4 = num2 % num1; // 28 % 5 = 3
-        num5 = (double) num2 / num1; // 28 / 5 = 5.6
+        num5 = (double) num2 / num1; // 28.0 / 5 = 5.6
 
-        System.out.println(num2 + " * " + num1 + " = "  + num3);
-        System.out.println(num2 + " % " + num1 + " = "  + num4);
-        System.out.println(num2 + " / " + num1 + " = "  + num5);
+        System.out.println(num2 + " * " + num1 + " = " + num3);
+        System.out.println(num2 + " % " + num1 + " = " + num4);
+        System.out.println(num2 + " / " + num1 + " = " + num5);
 
         System.out.println("++" + num1 + " = " + ++num1); // 6
-        System.out.println(num1 + "++ = "  + num1++); // 6
+        System.out.println(num1 + "++ = " + num1++); // 6
         System.out.println("num1 = " + num1); // 7
+
     }
 }

@@ -6,9 +6,9 @@ public class PrimitiveTypeSolve {
         System.out.println("=== [문제 1] 기본 자료형과 변수 선언 ===");
         // [문제 1-1] 이름, 나이, 키, 학점, 수강 여부(true)를 알맞은 자료형의 변수로 선언하고 출력하세요.
         // 힌트: String, int, double, char, boolean
-        String name = "김진광"; // 이 부분을 수정하세요.
-        int age = 26; // 이 부분을 수정하세요.
-        double height = 177.1; // 이 부분을 수정하세요.
+        String name = "하루"; // 이 부분을 수정하세요.
+        int age = 6; // 이 부분을 수정하세요.
+        double height = 20.56; // 이 부분을 수정하세요.
         char grade = 'A'; // 이 부분을 수정하세요.
         boolean isEnrolled = true; // 이 부분을 수정하세요.
         System.out.println("이름: " + name + ", 나이: " + age + ", 키: " + height + ", 학점: " + grade + ", 수강 여부: " + isEnrolled);

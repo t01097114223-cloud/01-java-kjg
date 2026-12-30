@@ -23,4 +23,3 @@ public class BreakContinueQuiz {
         System.out.println("마지막 숫자: " + num + ", 누적 합: " + sum); // 마지막 숫자: 10, 누적 합: 55
     }
 }
-
